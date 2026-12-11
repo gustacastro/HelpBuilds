@@ -1,6 +1,6 @@
 # HelpBuilds
 
-Overlay para Windows com mini navegador para guias de build de ARPGs (Diablo IV, Path of Exile, Path of Exile 2, Last Epoch), player de música e janela de vídeo do YouTube — tudo por cima do jogo.
+Overlay para Windows com mini navegador para guias de build de ARPGs (Diablo IV, Path of Exile, Path of Exile 2, Last Epoch), player de música e janela de vídeo do YouTube e da Twitch — tudo por cima do jogo.
 
 ## Baixar
 
@@ -16,7 +16,7 @@ O app se atualiza sozinho: quando sai versão nova, ele baixa e reinicia quando 
 | --- | --- |
 | `Alt+B` | Abre / fecha o navegador |
 | `Alt+M` | Player de música |
-| `Alt+Y` | Vídeo do YouTube |
+| `Alt+Y` | Vídeo do YouTube ou da Twitch |
 | `Alt+Shift+B` | Click-through |
 | `Alt+Shift+S` | Configurações |
 
